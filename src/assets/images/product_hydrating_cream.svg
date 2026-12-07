@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="468" rx="165" ry="22" fill="#1E1620" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="creamJar" x1="150" y1="240" x2="450" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F7EEF2"/>
+      <stop offset="100%" stop-color="#EAD8E1"/>
+    </linearGradient>
+    <linearGradient id="roseGoldLid" x1="160" y1="165" x2="440" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7DFD6"/>
+      <stop offset="50%" stop-color="#E7BAAD"/>
+      <stop offset="100%" stop-color="#C88D7F"/>
+    </linearGradient>
+  </defs>
+  <!-- Jar Body -->
+  <path d="M150 245H450V395C450 428 424 452 392 452H208C176 452 150 428 150 395V245Z" fill="url(#creamJar)" stroke="#E3CDD7" stroke-width="2"/>
+  <!-- Inner Frost Depth -->
+  <path d="M168 258H432V388C432 414 410 434 385 434H215C190 434 168 414 168 388V258Z" fill="#FFFFFF" fill-opacity="0.72"/>
+  <!-- Metallic Collar -->
+  <rect x="158" y="232" width="284" height="16" rx="6" fill="#D7A79B"/>
+  <!-- Rose-Gold Lid -->
+  <rect x="156" y="166" width="288" height="68" rx="22" fill="url(#roseGoldLid)"/>
+  <rect x="186" y="176" width="120" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+  <!-- Minimal Label -->
+  <rect x="218" y="302" width="164" height="78" rx="14" fill="#FFF9FB" stroke="#EAD4DF" stroke-width="1.5"/>
+  <circle cx="300" cy="326" r="8" fill="#D8006F" fill-opacity="0.78"/>
+  <rect x="252" y="346" width="96" height="6" rx="3" fill="#473842" fill-opacity="0.7"/>
+  <rect x="268" y="360" width="64" height="4" rx="2" fill="#8C7484" fill-opacity="0.5"/>
+</svg>
